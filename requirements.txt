@@ -1,0 +1,7 @@
+# Core toolkit uses only the Python standard library (argparse, subprocess,
+# json, socket, shutil, etc.) so it runs on a bare Windows install with no
+# pip installs required.
+#
+# Uncomment below only if you extend the toolkit with these optional dev/test tools:
+# pytest>=7.4
+# psutil>=5.9        # richer cross-platform CPU/process metrics if you want to go beyond WMI
